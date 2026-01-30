@@ -1,0 +1,59 @@
+Web UI / dashboard framework:
+streamlit>=1.28.0
+
+Computer vision image/video processing:
+opencv-python>=4.8.0
+
+High-level face detection & recognition:
+face-recognition>=1.3.0
+
+Low-level ML models used for face recognition:
+dlib>=19.24.0
+
+Numerical computing & arrays:
+numpy>=1.24.0
+
+Image loading, manipulation, and saving:
+Pillow>=10.0.0
+
+Scientific & mathematical computations:
+scipy>=1.11.0
+
+Excel file reading/writing:
+openpyxl>=3.1.0
+
+Data analysis & tabular data handling:
+pandas>=2.0.0
+
+Google authentication (OAuth & credentials):
+google-auth>=2.25.0
+
+OAuth flow handling for Google APIs:
+google-auth-oauthlib>=1.2.0
+
+HTTP transport for Google authentication:
+google-auth-httplib2>=0.2.0
+
+Access to Google APIs (Drive, Sheets, etc.):
+google-api-python-client>=2.100.0
+
+Environment variable management (.env files):
+python-dotenv>=1.0.0
+
+SMS, WhatsApp, and voice notifications:
+twilio>=8.0.0
+
+Data validation & settings management:
+pydantic>=2.0.0
+
+HTTP requests to external APIs:
+requests>=2.31.0
+
+Timezone handling:
+pytz>=2023.3
+
+Task scheduling & background jobs:
+APScheduler>=3.10.0
+
+Encryption, hashing, and security utilities:
+cryptography>=41.0.0
